@@ -132,10 +132,10 @@ export default function Home() {
           <Reveal>
             <SectionHead eyebrow="Технологии" title="Строим из того, что подходит именно вам" sub="Три технологии, один стандарт качества. Поможем выбрать под бюджет, участок и сроки." />
           </Reveal>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
             {SERVICES.map((s, i) => (
               <Reveal key={s.t} delay={i * 60}>
-                <div className="h-full rounded-2xl border border-sand bg-white p-7 transition-all hover:-translate-y-1 hover:shadow-lg">
+                <div className="h-full rounded-2xl border border-sand bg-white p-4 transition-all hover:-translate-y-1 hover:shadow-lg sm:p-7">
                   <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-forest/10 text-forest">
                     <ServiceIcon name={s.icon} />
                   </span>
@@ -175,10 +175,10 @@ export default function Home() {
             <Reveal>
               <SectionHead dark eyebrow="Как мы работаем" title="Шесть шагов до вашего дома" sub="Прозрачный процесс с фиксированной сметой и отчётом со стройки на каждом этапе." />
             </Reveal>
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
               {STEPS.map((s, i) => (
                 <Reveal key={s.t} delay={i * 60}>
-                  <div className="h-full rounded-2xl border border-white/10 bg-white/5 p-7">
+                  <div className="h-full rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-7">
                     <span className="text-3xl font-extrabold text-amber-soft">0{i + 1}</span>
                     <h3 className="mt-3 text-lg font-bold">{s.t}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-cream/70">{s.d}</p>
@@ -279,7 +279,7 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="bg-forest-deep text-cream/80">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-14 sm:gap-10 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-amber text-forest-deep">

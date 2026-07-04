@@ -86,7 +86,7 @@ export default function Catalog() {
         ))}
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
         {list.map((p) => (
           <article
             key={p.name}
@@ -94,7 +94,7 @@ export default function Catalog() {
           >
             <button
               onClick={() => setActive(p)}
-              className="relative block h-44 w-full overflow-hidden bg-forest-deep text-left"
+              className="relative block h-32 w-full overflow-hidden bg-forest-deep text-left sm:h-44"
               aria-label={`Открыть проект «${p.name}»`}
             >
               <Image
@@ -112,15 +112,15 @@ export default function Catalog() {
               </span>
             </button>
 
-            <div className="p-5">
-              <h3 className="text-lg font-extrabold text-forest-deep">«{p.name}»</h3>
-              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-muted">
+            <div className="p-3 sm:p-5">
+              <h3 className="text-base font-extrabold text-forest-deep sm:text-lg">«{p.name}»</h3>
+              <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs font-medium text-muted sm:mt-3 sm:gap-x-4">
                 <span>{p.floors} эт.</span>
                 <span>{p.bedrooms} спальни</span>
                 <span>{p.area} м²</span>
               </div>
-              <div className="mt-4 flex items-center justify-between border-t border-sand pt-4">
-                <span className="text-base font-bold text-ink">{fromPrice(p.area, p.floors, p.type)}</span>
+              <div className="mt-3 flex flex-col items-start gap-1.5 border-t border-sand pt-3 sm:mt-4 sm:flex-row sm:items-center sm:justify-between sm:pt-4">
+                <span className="text-sm font-bold text-ink sm:text-base">{fromPrice(p.area, p.floors, p.type)}</span>
                 <button
                   onClick={() => setActive(p)}
                   className="text-sm font-semibold text-forest transition-colors group-hover:text-amber"
