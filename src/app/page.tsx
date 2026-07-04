@@ -67,11 +67,11 @@ export default function Home() {
                 Строим каркасные дома, дома из бруса и газобетона с фиксированной сметой
                 и гарантией 5 лет. От проекта до ключей — один подрядчик.
               </p>
-              <div className="mt-9 flex flex-wrap gap-4">
-                <a href="#calculator" className="rounded-full bg-amber px-7 py-3.5 text-sm font-bold text-forest-deep transition-colors hover:bg-amber-soft">
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+                <a href="#calculator" className="rounded-full bg-amber px-7 py-3.5 text-center text-sm font-bold text-forest-deep transition-colors hover:bg-amber-soft">
                   Рассчитать стоимость
                 </a>
-                <a href="#catalog" className="rounded-full border border-white/20 px-7 py-3.5 text-sm font-semibold text-cream transition-colors hover:bg-white/10">
+                <a href="#catalog" className="rounded-full border border-white/20 px-7 py-3.5 text-center text-sm font-semibold text-cream transition-colors hover:bg-white/10">
                   Смотреть проекты
                 </a>
               </div>

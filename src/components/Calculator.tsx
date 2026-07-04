@@ -75,7 +75,7 @@ export default function Calculator() {
       <div className="flex flex-col justify-between rounded-2xl bg-forest-deep p-7 text-cream">
         <div>
           <p className="text-sm font-medium text-cream/70">Ориентировочная стоимость</p>
-          <p className="mt-2 text-4xl font-extrabold leading-none tracking-tight sm:text-5xl">
+          <p className="mt-2 text-3xl font-extrabold leading-none tracking-tight tabular-nums sm:text-4xl lg:text-5xl">
             {rub.format(total)}
           </p>
           <p className="mt-3 text-sm text-cream/70">
