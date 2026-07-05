@@ -22,7 +22,7 @@ export default function Calculator() {
   }, [area, floors, material, finish]);
 
   return (
-    <div className="grid gap-8 rounded-3xl border border-sand bg-white/60 p-6 shadow-sm sm:p-9 lg:grid-cols-[1.1fr_0.9fr]">
+    <div className="flex flex-col gap-6 rounded-3xl border border-sand bg-white/60 p-5 shadow-sm sm:gap-8 sm:p-9 lg:grid lg:grid-cols-[1.1fr_0.9fr]">
       {/* Управление */}
       <div className="space-y-7">
         <div>
@@ -72,7 +72,7 @@ export default function Calculator() {
       </div>
 
       {/* Итог */}
-      <div className="flex flex-col justify-between rounded-2xl bg-forest-deep p-7 text-cream">
+      <div className="sticky top-[68px] z-20 order-first flex flex-col justify-between rounded-2xl bg-forest-deep p-5 text-cream shadow-lg sm:p-7 lg:static lg:top-auto lg:z-auto lg:order-none lg:shadow-none">
         <div>
           <p className="text-sm font-medium text-cream/70">Ориентировочная стоимость</p>
           <p className="mt-2 text-3xl font-extrabold leading-none tracking-tight tabular-nums sm:text-4xl lg:text-5xl">
@@ -82,7 +82,7 @@ export default function Calculator() {
             ≈ {rub.format(perM2)} за м² · фиксируется в договоре
           </p>
 
-          <ul className="mt-6 space-y-2.5 border-t border-white/10 pt-6 text-sm">
+          <ul className="mt-6 hidden space-y-2.5 border-t border-white/10 pt-6 text-sm lg:block">
             <SummRow k="Площадь" v={`${area} м²`} />
             <SummRow k="Этажность" v={`${floors} ${floors === 1 ? "этаж" : "этажа"}`} />
             <SummRow k="Материал" v={MATERIALS.find((m) => m.id === material)!.label} />
@@ -92,7 +92,7 @@ export default function Calculator() {
 
         <a
           href="#lead"
-          className="mt-7 block rounded-full bg-amber px-6 py-3.5 text-center text-sm font-bold text-forest-deep transition-colors hover:bg-amber-soft"
+          className="mt-5 block rounded-full bg-amber px-6 py-3.5 text-center text-sm font-bold text-forest-deep transition-colors hover:bg-amber-soft sm:mt-7"
         >
           Получить точную смету
         </a>
